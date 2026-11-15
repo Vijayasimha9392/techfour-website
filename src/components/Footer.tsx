@@ -20,7 +20,7 @@ const linkClass =
 export function Footer() {
   return (
     <footer className="relative border-t border-border bg-surface/60">
-      <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8">
+      <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-14 md:py-16">
         <div className="grid gap-12 lg:grid-cols-[1.3fr_0.7fr_1fr_1fr]">
           <div>
             <Logo />
@@ -52,7 +52,11 @@ export function Footer() {
             <ul className="mt-5 space-y-3">
               {team.map((dev) => (
                 <li key={dev.id}>
-                  <SmartLink href={dev.links.linkedin} className={linkClass} placeholderHint="LinkedIn link not added yet">
+                  <SmartLink
+                    href={dev.links.linkedin}
+                    className={linkClass}
+                    placeholderHint="LinkedIn link not added yet"
+                  >
                     <LinkedinIcon className="size-3.5" />
                     {dev.name}
                   </SmartLink>
@@ -68,7 +72,11 @@ export function Footer() {
             <ul className="mt-5 space-y-3">
               {team.map((dev) => (
                 <li key={dev.id}>
-                  <SmartLink href={dev.links.github} className={linkClass} placeholderHint="GitHub link not added yet">
+                  <SmartLink
+                    href={dev.links.github}
+                    className={linkClass}
+                    placeholderHint="GitHub link not added yet"
+                  >
                     <GithubIcon className="size-3.5" />
                     {dev.name}
                   </SmartLink>
@@ -78,7 +86,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-4 border-t border-border pt-8 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 flex flex-col gap-4 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>

@@ -32,23 +32,23 @@ export function Hero() {
         className="absolute -top-32 left-1/2 h-[360px] w-[90%] -translate-x-1/2 rounded-full glow-primary blur-3xl sm:h-[480px] lg:-top-40 lg:h-[520px]"
       />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-6 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
         <div>
           <motion.p
             {...fade(0)}
-            className="inline-flex items-center gap-2 rounded-full border border-border-strong bg-surface/80 px-3 py-1 text-xs font-medium text-secondary-foreground backdrop-blur sm:px-3.5 sm:py-1.5 sm:text-[13px]"
+            className="inline-flex items-center gap-2 rounded-full border border-border-strong bg-surface/80 px-3 py-1 text-[10px] font-medium text-secondary-foreground backdrop-blur xs:text-xs sm:px-3.5 sm:py-1.5 sm:text-[13px]"
           >
             <span className="relative flex size-2" aria-hidden>
               <span className="absolute inset-0 rounded-full bg-success animate-ping-soft" />
               <span className="relative size-2 rounded-full bg-success" />
             </span>
-            Available for Freelance Projects &amp; Individual Full-Time Opportunities
+            <span className="truncate">Available for Freelance &amp; Full-Time</span>
           </motion.p>
 
           <motion.h1
             {...fade(0.08)}
             id="hero-title"
-            className="mt-6 text-balance text-3xl font-semibold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-[3.75rem] lg:leading-[1.05]"
+            className="mt-4 text-balance text-2xl font-semibold leading-tight tracking-tight text-foreground xs:text-3xl sm:text-4xl lg:text-[3.75rem] lg:leading-[1.05]"
           >
             Four Developers. One Vision.{" "}
             <span className="text-gradient">Limitless Possibilities.</span>
@@ -56,34 +56,41 @@ export function Hero() {
 
           <motion.p
             {...fade(0.16)}
-            className="mt-5 max-w-xl text-pretty text-base font-medium leading-relaxed text-secondary-foreground sm:text-lg"
+            className="mt-4 max-w-xl text-pretty text-sm font-medium leading-relaxed text-secondary-foreground xs:text-base sm:text-lg"
           >
             We are a team of four technology professionals ready to turn your ideas into powerful
             digital solutions.
           </motion.p>
           <motion.p
             {...fade(0.22)}
-            className="mt-3 max-w-xl text-pretty leading-relaxed text-muted-foreground sm:text-base"
+            className="mt-3 max-w-xl text-pretty text-xs leading-relaxed text-muted-foreground xs:text-sm sm:text-base"
           >
-            From full-stack application development and AI-powered solutions to data science and
-            DevOps automation, TechFour combines complementary technical expertise to build,
-            innovate, and deliver.
+            From full-stack development and AI solutions to data science and DevOps automation,
+            TechFour combines expertise to build and deliver.
           </motion.p>
 
-          <motion.div {...fade(0.3)} className="mt-8 flex flex-wrap items-center gap-3">
-            <Button asChild variant="hero" size="lg" className="sm:size-xl">
+          <motion.div
+            {...fade(0.3)}
+            className="mt-6 flex flex-col gap-3 xs:flex-row xs:flex-wrap xs:items-center"
+          >
+            <Button asChild variant="hero" size="lg" className="w-full xs:w-auto sm:size-xl">
               <a href="#contact" onClick={go("contact")}>
                 Hire Our Team <ArrowRight />
               </a>
             </Button>
-            <Button asChild variant="glass" size="lg" className="sm:size-xl">
+            <Button asChild variant="glass" size="lg" className="w-full xs:w-auto sm:size-xl">
               <a href="#projects" onClick={go("projects")}>
                 Explore Our Projects
               </a>
             </Button>
-            <Button asChild variant="ghost" size="lg" className="px-3 sm:px-4 sm:size-xl">
+            <Button
+              asChild
+              variant="ghost"
+              size="lg"
+              className="w-full px-3 xs:w-auto sm:px-4 sm:size-xl"
+            >
               <a href="#team" onClick={go("team")}>
-                Meet Our Developers
+                Meet Developers
               </a>
             </Button>
           </motion.div>
@@ -99,8 +106,8 @@ export function Hero() {
         </motion.div>
       </div>
 
-      <div className="relative mx-auto mt-12 max-w-7xl px-5 sm:px-8 lg:mt-16">
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="relative mx-auto mt-10 max-w-7xl px-5 sm:px-8 lg:mt-16">
+        <ul className="grid gap-3 xs:grid-cols-2 lg:grid-cols-4">
           {tracks.map((track, i) => {
             const Icon = track.icon;
             const dev = getDeveloper(track.ownerId);

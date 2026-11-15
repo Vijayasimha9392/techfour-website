@@ -9,13 +9,7 @@ import { cn } from "@/lib/utils";
 import type { Project, TrackId } from "@/types";
 import { ProjectThumb } from "./ProjectThumb";
 import { Button } from "./ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogHeader,
-  DialogTitle,
-} from "./ui/dialog";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "./ui/dialog";
 import { Section, SectionHeading } from "./ui/section";
 import { GithubIcon } from "./ui/social-icons";
 import { SmartLink } from "./ui/smart-link";
@@ -48,8 +42,9 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: () => void
     <article
       className={cn(
         track.colorClass,
-        "group surface-card relative flex h-full flex-col overflow-hidden rounded-2xl transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-track/40",
+        "group surface-card relative flex flex-col overflow-hidden rounded-2xl transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-track/40",
         project.isPlaceholder && "border-dashed",
+        "p-3 sm:p-4 md:p-5",
       )}
     >
       <div className="relative">
@@ -91,7 +86,10 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: () => void
           )}
           <Button variant="outline" size="sm" onClick={onOpen} className="shrink-0">
             Details
-            <span className="sr-only"> for {project.title} by {owner.name}</span>
+            <span className="sr-only">
+              {" "}
+              for {project.title} by {owner.name}
+            </span>
           </Button>
         </div>
       </div>
@@ -174,7 +172,9 @@ function ProjectDialog({ project, onClose }: { project: Project | null; onClose:
                   className="inline-flex h-10 items-center gap-2 rounded-lg border border-border-strong px-4 text-sm font-medium text-foreground transition-colors hover:border-track/50"
                 >
                   <ArrowUpRight className="size-4" />
-                  {isPlaceholderLink(project.demoUrl) ? "Demo: Add live deployment URL" : "Live demo"}
+                  {isPlaceholderLink(project.demoUrl)
+                    ? "Demo: Add live deployment URL"
+                    : "Live demo"}
                 </SmartLink>
               </div>
             </div>
@@ -253,7 +253,7 @@ export function Projects() {
         Showing {visible.length} projects
       </p>
 
-      <motion.ul layout className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <motion.ul layout className="mt-8 grid gap-5 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
         <AnimatePresence mode="popLayout" initial={false}>
           {visible.map((project) => (
             <motion.li

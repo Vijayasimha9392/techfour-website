@@ -37,6 +37,7 @@ export const team: Developer[] = [
       github: "https://github.com/Vijayasimha9392",
       portfolio: "https://vijayasimhaportfolio.tech/",
       email: "vijayasimhatammineni@gmail.com",
+      phone: "+91-9392854289",
     },
     availability: { fullTime: true, freelance: true },
     image: "/images/team/vijayasimha.jpeg",
@@ -45,7 +46,8 @@ export const team: Developer[] = [
       {
         id: "java-ai-01",
         title: "AI Resume Analyzer & Career Intelligence Platform",
-        description: "An AI-powered career intelligence platform that helps job seekers analyze resumes, evaluate ATS compatibility, discover relevant job opportunities, identify skill gaps, and prepare for interviews.",
+        description:
+          "An AI-powered career intelligence platform that helps job seekers analyze resumes, evaluate ATS compatibility, discover relevant job opportunities, identify skill gaps, and prepare for interviews.",
         technologies: [
           "Java",
           "Spring Boot",
@@ -63,12 +65,13 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
       {
         id: "java-ai-02",
         title: "Event Booking & Management System",
-        description: "A full-stack event management platform that lets users discover events, reserve tickets, manage bookings, and process payments through a streamlined interface.",
+        description:
+          "A full-stack event management platform that lets users discover events, reserve tickets, manage bookings, and process payments through a streamlined interface.",
         technologies: [
           "Java",
           "Spring Boot",
@@ -86,12 +89,13 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
       {
         id: "java-ai-03",
         title: "Healthcare Management & Workflow Platform",
-        description: "An enterprise healthcare application designed to streamline patient services, billing, pharmacy operations, prescription management, and administrative workflows through integrated backend services.",
+        description:
+          "An enterprise healthcare application designed to streamline patient services, billing, pharmacy operations, prescription management, and administrative workflows through integrated backend services.",
         technologies: [
           "Java",
           "Spring Boot",
@@ -109,7 +113,7 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
     ],
   },
@@ -131,6 +135,7 @@ export const team: Developer[] = [
       github: "https://github.com/lshekar45",
       portfolio: "#",
       email: "lakshmishekardangeti25@gmail.com",
+      phone: "+91-9573346479",
     },
     availability: { fullTime: true, freelance: true },
     image: "/images/team/shekar.jpeg",
@@ -139,7 +144,8 @@ export const team: Developer[] = [
       {
         id: "dotnet-01",
         title: "LiveWell Patient Management API",
-        description: "A secure patient management system built for LiveWell Services that centralises patient records, clinical history and treatment plans behind a unified API layer.",
+        description:
+          "A secure patient management system built for LiveWell Services that centralises patient records, clinical history and treatment plans behind a unified API layer.",
         technologies: [
           "C#",
           "ASP.NET Core",
@@ -159,12 +165,13 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
       {
         id: "dotnet-02",
         title: "Clinic Appointment Scheduling System",
-        description: "An automated clinic appointment scheduling platform that manages doctor availability, patient bookings, reminders and queue management.",
+        description:
+          "An automated clinic appointment scheduling platform that manages doctor availability, patient bookings, reminders and queue management.",
         technologies: [
           "C#",
           "ASP.NET Core",
@@ -186,12 +193,13 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
       {
         id: "dotnet-03",
         title: "Healthcare Analytics Dashboard",
-        description: "A reporting dashboard that turns raw clinical and operational data into actionable insights for clinic managers.",
+        description:
+          "A reporting dashboard that turns raw clinical and operational data into actionable insights for clinic managers.",
         technologies: [
           "C#",
           "ASP.NET Core",
@@ -212,7 +220,7 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
     ],
   },
@@ -247,6 +255,7 @@ export const team: Developer[] = [
       github: "https://github.com/DineshBoini",
       portfolio: "#",
       email: "dineshboini2003@gmail.com",
+      phone: "+91-7095741043",
     },
     availability: { fullTime: true, freelance: true },
     image: "/images/team/dinesh.jpeg",
@@ -255,7 +264,8 @@ export const team: Developer[] = [
       {
         id: "data-01",
         title: "RAG-Powered AI Chatbot",
-        description: "A Retrieval-Augmented Generation chatbot that lets users upload PDF documents and receive context-aware answers through semantic search and vector retrieval.",
+        description:
+          "A Retrieval-Augmented Generation chatbot that lets users upload PDF documents and receive context-aware answers through semantic search and vector retrieval.",
         technologies: [
           "Python",
           "LangGraph",
@@ -275,12 +285,13 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
       {
         id: "data-02",
         title: "Resource Crisis Prediction & Intelligent Decision System",
-        description: "A machine learning pipeline that predicts resource crises from 77,000+ multi-source consumption records and recommends allocation decisions.",
+        description:
+          "A machine learning pipeline that predicts resource crises from 77,000+ multi-source consumption records and recommends allocation decisions.",
         technologies: [
           "Python",
           "Random Forest",
@@ -299,12 +310,13 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
       {
         id: "data-03",
         title: "Predictive Analytics & Customer Intelligence Platform",
-        description: "A predictive analytics platform that turns raw business data into actionable customer insights and forecasting models.",
+        description:
+          "A predictive analytics platform that turns raw business data into actionable customer insights and forecasting models.",
         technologies: [
           "Python",
           "Machine Learning",
@@ -323,7 +335,7 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
     ],
   },
@@ -354,6 +366,7 @@ export const team: Developer[] = [
       github: "https://github.com/maniSource-code",
       portfolio: "#",
       email: "mangalapallimanikanta9898@gmail.com",
+      phone: "+91-8520813493",
     },
     availability: { fullTime: true, freelance: true },
     image: "/images/team/manikanta.jpeg",
@@ -362,7 +375,8 @@ export const team: Developer[] = [
       {
         id: "devops-01",
         title: "Automated CI/CD Pipeline Infrastructure",
-        description: "Designed and implemented a robust CI/CD pipeline to automate testing, building, and deployment processes, significantly reducing time-to-market.",
+        description:
+          "Designed and implemented a robust CI/CD pipeline to automate testing, building, and deployment processes, significantly reducing time-to-market.",
         technologies: ["DevOps", "CI/CD", "Jenkins", "Docker", "Git", "Linux", "Shell Scripting"],
         details: "",
         ownerId: "manikanta",
@@ -370,12 +384,13 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
       {
         id: "devops-02",
         title: "Kubernetes Cluster Orchestration & Scaling",
-        description: "Orchestrated a scalable and highly available Kubernetes cluster to manage containerized microservices, ensuring optimal resource utilization and application reliability.",
+        description:
+          "Orchestrated a scalable and highly available Kubernetes cluster to manage containerized microservices, ensuring optimal resource utilization and application reliability.",
         technologies: [
           "DevOps",
           "Kubernetes",
@@ -392,12 +407,13 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
       {
         id: "devops-03",
         title: "Cloud Infrastructure as Code (IaC) Migration",
-        description: "Migrated legacy on-premise infrastructure to AWS, utilizing Infrastructure as Code (IaC) to create reproducible and scalable cloud environments.",
+        description:
+          "Migrated legacy on-premise infrastructure to AWS, utilizing Infrastructure as Code (IaC) to create reproducible and scalable cloud environments.",
         technologies: [
           "DevOps",
           "AWS",
@@ -413,7 +429,7 @@ export const team: Developer[] = [
         repoUrl: "",
         demoUrl: "",
         featured: false,
-        isPlaceholder: false
+        isPlaceholder: false,
       },
     ],
   },

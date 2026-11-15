@@ -17,7 +17,7 @@ export function Section({
     <section
       id={id}
       aria-labelledby={labelledBy}
-      className={cn("relative scroll-mt-20 py-20 sm:py-24 md:py-28", className)}
+      className={cn("relative scroll-mt-20 py-12 sm:py-16 md:py-20 lg:py-24", className)}
     >
       <div className="mx-auto w-full max-w-full px-5 sm:px-6 md:max-w-7xl md:px-8">{children}</div>
     </section>
@@ -42,7 +42,7 @@ export function SectionHeading({
   return (
     <Reveal
       className={cn(
-        "max-w-3xl",
+        "max-w-2xl sm:max-w-3xl",
         align === "center" && "mx-auto text-center",
         className,
       )}
@@ -60,7 +60,7 @@ export function SectionHeading({
         {title}
       </h2>
       {description && (
-        <p className="mt-5 text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
+        <p className="mt-4 text-pretty text-sm sm:text-base md:text-lg leading-relaxed text-muted-foreground">
           {description}
         </p>
       )}

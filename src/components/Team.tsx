@@ -32,7 +32,10 @@ export function AvailabilityPill({ dev }: { dev: Developer }) {
           : "border-border-strong bg-muted text-muted-foreground",
       )}
     >
-      <span aria-hidden className={cn("size-1.5 rounded-full", available ? "bg-success" : "bg-muted-foreground")} />
+      <span
+        aria-hidden
+        className={cn("size-1.5 rounded-full", available ? "bg-success" : "bg-muted-foreground")}
+      />
       {label}
     </span>
   );
@@ -45,7 +48,7 @@ function DeveloperCard({ dev }: { dev: Developer }) {
       aria-labelledby={`dev-${dev.id}`}
       className={cn(
         track.colorClass,
-        "group surface-card relative flex h-full flex-col overflow-hidden rounded-3xl p-6 transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-track/40 sm:p-8",
+        "group surface-card relative flex h-full flex-col overflow-hidden rounded-2xl p-4 transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-track/40 sm:p-5 md:p-6",
       )}
     >
       <div
@@ -56,7 +59,10 @@ function DeveloperCard({ dev }: { dev: Developer }) {
         <DeveloperAvatar dev={dev} />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
-            <h3 id={`dev-${dev.id}`} className="text-xl font-semibold tracking-tight text-foreground">
+            <h3
+              id={`dev-${dev.id}`}
+              className="text-xl font-semibold tracking-tight text-foreground"
+            >
               {dev.name}
             </h3>
           </div>
@@ -142,7 +148,7 @@ export function Team() {
         title="Meet Our Developers"
         description="Four specialists, each available to hire individually — and stronger together on end-to-end projects."
       />
-      <ul className="mt-14 grid gap-5 lg:grid-cols-2">
+      <ul className="mt-14 grid gap-5 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
         {team.map((dev, i) => (
           <li key={dev.id}>
             <Reveal delay={i * 0.06} className="h-full">

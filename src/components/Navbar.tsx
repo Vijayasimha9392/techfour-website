@@ -63,10 +63,10 @@ export function Navbar() {
     >
       <nav
         aria-label="Primary"
-        className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-5 sm:px-8"
+        className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:px-6"
       >
-        <a href="#home" onClick={go("home")} className="rounded-lg">
-          <Logo />
+        <a href="#home" onClick={go("home")} className="rounded-lg shrink-0">
+          <Logo className="gap-1.5 sm:gap-2" />
         </a>
 
         <ul className="hidden items-center gap-1 lg:flex">
@@ -96,7 +96,7 @@ export function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 shrink-0">
           <Button asChild variant="hero" size="sm" className="hidden h-9 px-4 sm:inline-flex">
             <a href="#contact" onClick={go("contact")}>
               Hire Us
@@ -104,7 +104,7 @@ export function Navbar() {
           </Button>
           <button
             type="button"
-            className="inline-flex size-10 items-center justify-center rounded-lg border border-border-strong text-foreground lg:hidden"
+            className="inline-flex size-9 items-center justify-center rounded-lg border border-border-strong text-foreground lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -120,7 +120,7 @@ export function Navbar() {
         hidden={!open}
         className="border-t border-border bg-background/95 backdrop-blur-xl lg:hidden"
       >
-        <ul className="mx-auto flex max-w-7xl flex-col gap-1 px-5 py-4 sm:px-8">
+        <ul className="mx-auto flex max-w-7xl flex-col gap-1 px-5 py-3 sm:px-8">
           {navItems.map((item) => (
             <li key={item.id}>
               <a
@@ -128,7 +128,7 @@ export function Navbar() {
                 onClick={go(item.id)}
                 aria-current={active === item.id ? "true" : undefined}
                 className={cn(
-                  "flex items-center justify-between rounded-lg px-3 py-3 text-base",
+                  "flex items-center justify-between rounded-lg px-3 py-2.5 text-sm",
                   active === item.id
                     ? "bg-accent text-foreground"
                     : "text-muted-foreground hover:bg-accent/60 hover:text-foreground",

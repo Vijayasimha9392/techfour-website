@@ -22,6 +22,7 @@ export interface SocialLinks {
   github: string;
   portfolio: string;
   email?: string;
+  phone?: string;
 }
 
 export interface Availability {
